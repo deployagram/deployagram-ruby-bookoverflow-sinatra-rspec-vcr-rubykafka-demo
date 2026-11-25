@@ -1,0 +1,23 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://classicbooks:8080/ClassicBooks/random
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept:
+      - application/json
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Content-Type:
+      - application/json
+    body:
+      encoding: UTF-8
+      string: '{"name":"Pride and Prejudice","edition":"Penguin Classics","format":"Paperback","authors":["Jane Austen"]}'
+  recorded_at: Wed, 25 Nov 2026 10:00:00 GMT
+recorded_with: VCR 6.4.1
